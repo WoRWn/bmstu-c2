@@ -1,0 +1,1 @@
+func_tests/data/neg_00_in_file.txt out/neg_02_out_file.txt

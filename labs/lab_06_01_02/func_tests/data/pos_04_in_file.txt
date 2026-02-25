@@ -1,0 +1,12 @@
+orange
+0.1
+2
+orange_juice
+1
+5
+lemon
+3
+2
+apple
+4
+2
